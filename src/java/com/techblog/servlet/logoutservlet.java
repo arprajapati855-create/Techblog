@@ -8,7 +8,6 @@ package com.techblog.servlet;
 import com.techblog.entitis.message;
 import java.io.IOException;
 import java.io.PrintWriter;
-import javafx.scene.control.Alert;
 import javax.servlet.ServletException;
 import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
